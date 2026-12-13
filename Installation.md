@@ -17,8 +17,10 @@ Ouvrez une invite de commande (cmd) sur votre PC Windows et exécutez ces instal
 
 • Relais audio YouTube & Radio :
 pip install yt-dlp
+
 • Contrôle de la TV Samsung (WebSocket + Wake-on-LAN) :
 pip install samsungtvws wakeonlan
+
 • Contrôle de la PlayStation 5 (via Node.js / npm) :
 npm install -g playactor
 (Pensez à lancer une première fois playactor login dans cmd pour appairer votre PS5 en mode repos).
@@ -27,14 +29,21 @@ npm install -g playactor
 3. Fichiers locaux (ex: C:\gatebox\)
 
 • Votre avatar 3D : avatar.vrm (placé à la racine du dossier de serveur_miku.py).
+
 • Les librairies 3D locales: three.min.js, GLTFLoader.js et three-vrm.min.js.
+
 • Les fichiers générés automatiquement par serveur_miku.py :
+
 	• memoire_miku.json (souvenirs et historique des conversations)
+
 	• hue_config.json (adresse IP et clé d'appairage de votre pont Philips Hue)
+
 	• whitelist.json (liste des logiciels Windows autorisés à être ouverts/fermés)
+
 	• tv_token.txt (jeton d'autorisation de votre TV Samsung)
 
 4. Réglage sur votre téléphone Android (pour le boîtier holographique)
 
 • Google Chrome : Pour ouvrir la page via l'adresse locale de votre PC (ex. http://192.168.1.10:8080/).
+
 • Autorisation du micro en réseau local (http://) : Dans Chrome Android, ouvrir chrome://flags, rechercher Insecure origins treated as secure, ajouter http://xxx.xxx.xxx.xxx:8080 (ex: http://192.168.1.10:8080/), passer sur Enabled et relancer Chrome pour que le micro fonctionne en continu sans HTTPS.
