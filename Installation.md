@@ -45,10 +45,15 @@ npm install -g playactor
 • Le serveur local qui va gèrer votre miku-box: miku_serveur.py 
 
 Modifiez les lignes suivantes pour les lampes phillips, la ps5 et la tv samsung
+
 Ajoutez l'IP de votre bridge phillips hue entre les " : HUE_BRIDGE_IP = "ADD YOUR HUE BRIDGE IP HERE (ex:192.168.1.11)"
+
 Ajoutez l'IP de votre bridge tv samsung entre les " : TV_IP = "ADD YOUR SAMSUNG TV IP HERE (ex:192.168.1.11)"
+
 Ajoutez l'adresse MAC de votre bridge tv samsung entre les " : TV_MAC = "ADD YOUR SAMSUNG TV MAC ADRESS HERE"
+
 Ajoutez l'ID de votre PS5 entre les " : PS5_HOST_ID = "ADD YOUR PS5 ID HERE"
+
 
 4. Réglage sur votre téléphone Android (pour le boîtier holographique)
 
