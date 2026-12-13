@@ -1,1 +1,1 @@
-Welcome to the gatebox-alpha wiki!
+Bienvenue dans le wiki Miku-box!
