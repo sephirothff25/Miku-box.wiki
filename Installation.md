@@ -1,10 +1,14 @@
 1. Logiciels principaux à installer sur votre PC Windows
 
 • [Python 3](https://www.python.org/download/releases/3.0/) (3.10 ou plus récent) : Indispensable pour exécuter votre serveur local serveur_miku.py (pensez à cocher « Add Python to PATH » lors de l'installation).
+
 • [Ollama](https://ollama.com/) (avec le modèle qwen2.5:3b) : Le moteur d'intelligence artificielle local qui fait parler Miku et gère sa mémoire sans abonnement ni cloud.
 	• Commande à lancer après installation : ollama pull qwen2.5:3b
+
 	• (Optionnel) Variable d'environnement Windows OLLAMA_ORIGINS=* et OLLAMA_HOST=0.0.0.0 pour que votre téléphone puisse interroger Ollama sur votre réseau Wi-Fi local.
+
 • Google Chrome (sur PC et sur Android) : Recommandé pour le rendu WebGL 3D fluide (Three.js), la synthèse vocale et la reconnaissance vocale continue (SpeechRecognition).
+
 • [Node.js](https://nodejs.org/en) (LTS) : Nécessaire uniquement si vous installez l'outil playactor pour allumer et mettre en veille votre PlayStation 5 à distance.
 
 2. Bibliothèques Python & Outils en ligne de commande (sur le PC)
